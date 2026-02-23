@@ -1,4 +1,5 @@
 **Play-Store-EDA-Project**
+
 **Problem Statement**
 The goal of this project is to understand what makes an app successful in the crowded Google Play Store. By looking at thousands of apps and user reviews, we wanted to find out if factors like price, size, and updates actually change how many people download an app or how much they like it.
 The first step was cleaning the data to make it reliable. We fixed "broken" information, such as an app that accidentally had a rating of 19 (when the max is 5), and made sure all app sizes were measured in the same way. We also removed thousands of duplicate reviews to ensure that one person’s opinion didn't count ten times by mistake.
